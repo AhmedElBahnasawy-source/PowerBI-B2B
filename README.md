@@ -11,4 +11,8 @@ Check the Data Modeling
 # Fourth: 
 Make Slicer for sales_agent from sales_teams Table and Slicer for Account from Accounts Table.  
 # Fifth: 
-Make 4 or 5 Questions from your own to Make Professional Interactive Report.
+Make 4 or 5 Questions from your own to Make Professional Interactive Report:
+1- Revenue by years.
+2- Products Value  by Series.
+3- Sectors Revenue.
+4- Deals percentage.
